@@ -62,3 +62,4 @@ Adopt the Styles sidebar from day one, before you write anything serious. Ten mi
 LibreOffice is a trademark of The Document Foundation. Libreoffice Still 24 is distributed by that project, and this page is an independent write-up. Feature behaviour can differ between builds and Windows versions.
 
 <!-- m:062088a09f -->
+
